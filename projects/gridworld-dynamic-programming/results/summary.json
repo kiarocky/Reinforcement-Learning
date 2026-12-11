@@ -1,0 +1,16 @@
+{
+  "grid_shape": [
+    5,
+    5
+  ],
+  "gamma": 0.9,
+  "tolerance": 1e-10,
+  "policy_evaluation_sweeps": 177,
+  "policy_evaluation_final_delta": 9.923795118993439e-11,
+  "value_iteration_sweeps": 242,
+  "value_iteration_final_delta": 9.385558996655163e-11,
+  "policy_value_at_A": 8.789291863489254,
+  "optimal_value_at_A": 24.419428096843607,
+  "policy_value_at_B": 5.322367594263344,
+  "optimal_value_at_B": 19.419428096843607
+}
