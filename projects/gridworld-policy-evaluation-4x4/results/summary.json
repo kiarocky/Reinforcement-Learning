@@ -1,0 +1,46 @@
+{
+  "grid_size": 4,
+  "terminal_states": [
+    [
+      0,
+      0
+    ],
+    [
+      3,
+      3
+    ]
+  ],
+  "policy": "uniform random over up, down, right, and left",
+  "reward_per_nonterminal_action": -1,
+  "gamma": 1.0,
+  "tolerance": 1e-10,
+  "max_iterations": 10000,
+  "sweeps": 426,
+  "final_delta": 9.748291063260695e-11,
+  "state_values": [
+    [
+      0.0,
+      -14.0,
+      -20.0,
+      -22.0
+    ],
+    [
+      -14.0,
+      -18.0,
+      -20.0,
+      -20.0
+    ],
+    [
+      -20.0,
+      -20.0,
+      -18.0,
+      -14.0
+    ],
+    [
+      -22.0,
+      -20.0,
+      -14.0,
+      0.0
+    ]
+  ]
+}
